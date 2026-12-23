@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autowoda",
+  "version": "1.0.0",
+  "name": "AutoWoda",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autowoda.AutoWoda"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
